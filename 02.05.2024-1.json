@@ -1,0 +1,25 @@
+{
+    "name": "Becky Acosta",
+    "age": 115,
+    "address": {
+        "street": "Mcconnell Parkway",
+        "city": "Robertview",
+        "state": "New York",
+        "zip": "66542"
+    },
+    "contact": {
+        "phone": "211.808.0363x85376",
+        "servicePhone": "800355090"
+    },
+    "birthday": "1910-09-05",
+    "ip": "170.232.179.161",
+    "foo": "bar",
+    "profile": {
+        "about": "Back somebody mouth. Return could cultural rise long. Anyone coach Democrat though test think.\nTrade use radio together gun four. Entire to six. Put into charge wide good cut develop.",
+        "bio": "Hospital reach across happy. Parent article include what list drop baby. Just administration purpose section position station."
+    },
+    "currency": [
+        "UYU",
+        "Uruguayan peso"
+    ]
+}
