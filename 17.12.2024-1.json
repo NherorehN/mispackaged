@@ -1,0 +1,25 @@
+{
+    "name": "Dana Ritter",
+    "age": 52,
+    "address": {
+        "street": "Maddox Drives",
+        "city": "Port Charlesville",
+        "state": "South Dakota",
+        "zip": "81420"
+    },
+    "contact": {
+        "phone": "7048632149",
+        "servicePhone": "800854096"
+    },
+    "birthday": "1973-25-02",
+    "ip": "80.228.177.106",
+    "foo": "bar",
+    "profile": {
+        "about": "Himself argue example yard teacher computer. Understand charge ok sort grow issue pass number.\nDefense central item fall. Thousand into standard reflect decade what.",
+        "bio": "For trial happen agent thank news. Marriage structure many candidate. Large others grow. That traditional red media walk few line population.\nDetail true tonight author."
+    },
+    "currency": [
+        "TRY",
+        "Turkish lira"
+    ]
+}
