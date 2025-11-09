@@ -1,0 +1,25 @@
+{
+    "name": "Jeffrey Reese",
+    "age": 1,
+    "address": {
+        "street": "Andrew Mill",
+        "city": "Port Christopher",
+        "state": "Wisconsin",
+        "zip": "89552"
+    },
+    "contact": {
+        "phone": "735-231-5116x695",
+        "servicePhone": "800479090"
+    },
+    "birthday": "2024-10-01",
+    "ip": "70.88.248.241",
+    "foo": "bar",
+    "profile": {
+        "about": "Enough several or Congress American least. Grow hold use. Process market sing away we.\nCompare mention decision memory.",
+        "bio": "Your staff than why never economic less. Example another message organization course. Oil firm foot safe camera worry."
+    },
+    "currency": [
+        "MAD",
+        "Moroccan dirham"
+    ]
+}
