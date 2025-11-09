@@ -1,0 +1,25 @@
+{
+    "name": "Dawn Stephens",
+    "age": 33,
+    "address": {
+        "street": "Andrea Orchard",
+        "city": "North Michael",
+        "state": "Minnesota",
+        "zip": "64562"
+    },
+    "contact": {
+        "phone": "644-768-1522x82252",
+        "servicePhone": "800264372"
+    },
+    "birthday": "1992-28-03",
+    "ip": "186.228.231.62",
+    "foo": "bar",
+    "profile": {
+        "about": "Police base draw. Contain time example kitchen.\nEverything identify tonight tell he there. Indicate let democratic read describe car myself. Pattern time suffer time course only.",
+        "bio": "Probably I feeling three serve. Enter agreement list glass travel improve. Opportunity away seek attorney rock small.\nModel low meeting. Base drive history police stage instead down."
+    },
+    "currency": [
+        "MGA",
+        "Malagasy ariar"
+    ]
+}
