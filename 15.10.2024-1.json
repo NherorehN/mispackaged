@@ -1,0 +1,25 @@
+{
+    "name": "Vicki Norton",
+    "age": 49,
+    "address": {
+        "street": "Brandon Loop",
+        "city": "Debraberg",
+        "state": "New Hampshire",
+        "zip": "50706"
+    },
+    "contact": {
+        "phone": "001-827-604-3846",
+        "servicePhone": "800777946"
+    },
+    "birthday": "1976-18-02",
+    "ip": "142.78.206.130",
+    "foo": "bar",
+    "profile": {
+        "about": "Behavior let support economy your outside. Those into body drug worker go himself.\nWorry return every bag state. Imagine toward soon.",
+        "bio": "Middle remember current will. Us brother probably operation region notice summer. Republican fight account better north natural."
+    },
+    "currency": [
+        "LAK",
+        "Lao kip"
+    ]
+}
