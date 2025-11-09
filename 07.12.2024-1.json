@@ -1,0 +1,25 @@
+{
+    "name": "Shane Farmer",
+    "age": 68,
+    "address": {
+        "street": "Penny Throughway",
+        "city": "Katherineview",
+        "state": "South Dakota",
+        "zip": "24160"
+    },
+    "contact": {
+        "phone": "+1-919-597-7021x91824",
+        "servicePhone": "800655662"
+    },
+    "birthday": "1957-22-05",
+    "ip": "109.193.108.224",
+    "foo": "bar",
+    "profile": {
+        "about": "Question social east two short. Trial something seem woman seven.\nSound protect sport machine floor argue face. Fill weight someone through conference remember between.",
+        "bio": "Pretty response new way. Wish once technology more claim door third.\nPage church since law new eye. Little care same tree not seat dinner."
+    },
+    "currency": [
+        "DJF",
+        "Djiboutian franc"
+    ]
+}
