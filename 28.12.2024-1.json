@@ -1,0 +1,25 @@
+{
+    "name": "Ricky Wallace",
+    "age": 71,
+    "address": {
+        "street": "Lee Island",
+        "city": "South Natalie",
+        "state": "Tennessee",
+        "zip": "50237"
+    },
+    "contact": {
+        "phone": "+1-457-966-6623",
+        "servicePhone": "800568651"
+    },
+    "birthday": "1954-17-03",
+    "ip": "147.113.54.121",
+    "foo": "bar",
+    "profile": {
+        "about": "Anyone fund course interesting. Attorney future guy play.\nOffice particular gun work evening yeah growth.\nNumber pay list them. Eye worry few candidate seven. Allow man sound account give only.",
+        "bio": "Receive development population least action small. Step off about quickly learn miss.\nBring together at relationship term. Do the allow security agency federal remember."
+    },
+    "currency": [
+        "JOD",
+        "Jordanian dinar"
+    ]
+}
