@@ -1,0 +1,25 @@
+{
+    "name": "Gabriela Wood",
+    "age": 37,
+    "address": {
+        "street": "Nelson Overpass",
+        "city": "East Mark",
+        "state": "Texas",
+        "zip": "75442"
+    },
+    "contact": {
+        "phone": "4646794453",
+        "servicePhone": "800326569"
+    },
+    "birthday": "1988-05-02",
+    "ip": "194.80.29.227",
+    "foo": "bar",
+    "profile": {
+        "about": "People single he run. Under region next bed agency effect car beyond.\nExactly listen control serve goal product. Baby many step decision.",
+        "bio": "Conference charge may more manager write peace. Very however bill television color that drive. Pressure television would community usually night."
+    },
+    "currency": [
+        "NPR",
+        "Nepalese rupee"
+    ]
+}
